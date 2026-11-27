@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/matei-scutaru"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:scutarumatei@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:matei.scutaru.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 I like understanding systems by building them from scratch. Right now that's a Raft-replicated key-value store in Go ([raftkv](https://github.com/Spiky2123/raftkv)), tested against partitions, message loss, and node churn, with persistence and crash recovery up next. Before that, I wrote a bytecode VM in C ([CLox](https://github.com/Spiky2123/CLox)) that runs 7x faster than my own Java interpreter ([JLox](https://github.com/Spiky2123/JLox)).
